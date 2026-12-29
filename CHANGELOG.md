@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.1](https://github.com/IamMrCupp/bench-recon/compare/v0.5.0...v0.5.1) (2026-12-29)
+
+
+### Documentation
+
+* **k8s:** pin the current release in the example overlay ([58b32c0](https://github.com/IamMrCupp/bench-recon/commit/58b32c040965f01f7ae75eee4b8c55ee47cff4c0))
+* **k8s:** pin the current release in the example overlay ([0b03232](https://github.com/IamMrCupp/bench-recon/commit/0b03232928b9178a40fd2089be039f3c2efb24f7))
+
 ## [0.5.0](https://github.com/IamMrCupp/bench-recon/compare/v0.4.0...v0.5.0) (2026-11-22)
 
 
