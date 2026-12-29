@@ -25,7 +25,7 @@ resources:
   - https://github.com/IamMrCupp/bench-recon//deploy/kubernetes?ref=main
 images:
   - name: ghcr.io/iammrcupp/bench-recon
-    newTag: "0.2"                         # pin a release
+    newTag: "0.5"                         # pin a release
 patches:
   - target: {kind: Deployment, name: bench-recon}
     patch: |-
